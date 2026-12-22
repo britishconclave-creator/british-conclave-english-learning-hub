@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://britishconclave-creator.github.io/british-conclave-english-learning-hub/sitemap.xml
